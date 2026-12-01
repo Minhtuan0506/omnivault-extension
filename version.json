@@ -1,15 +1,15 @@
 {
-  "version": "3.3.3",
+  "version": "3.3.4",
   "extension_id": "mflfmiibodbccokmmbfbngjbhgmiemco",
-  "published_at": "2026-11-30T10:38:57Z",
-  "changelog": "v3.3.3: Sửa dứt điểm banner 'chưa kết nối thiết bị' tồn dư sau khi ghép đôi; ủy quyền đẩy đồng bộ qua Service Worker + hẹn thử lại sau 1 phút; đồng bộ chuẩn UTF-16 với Android, timestamp đơn điệu chống lệch đồng hồ và bảo toàn liên kết App/Web.",
-  "crx_url": "https://github.com/Minhtuan0506/omnivault-extension/releases/download/v3.3.3/OmniVault-v3.3.3.crx",
+  "published_at": "2026-12-01T02:01:37Z",
+  "changelog": "v3.3.4: Mở khóa Windows Security / Passkey (WebAuthn PRF + Envelope DEK v2) hỗ trợ Windows Hello, khóa bảo mật FIDO2 và điện thoại (QR); giữ nguyên mã PIN làm kênh dự phòng và tương thích ngược 100% kho cũ.",
+  "crx_url": "https://github.com/Minhtuan0506/omnivault-extension/releases/download/v3.3.4/OmniVault-v3.3.4.crx",
   "crx_pages_url": "https://minhtuan0506.github.io/omnivault-extension/OmniVault.crx",
-  "crx_sha256": "ecad4b1d3799d468277cbb24adc4f496dd62ce03c2906c3870db71257f4d1cb4",
-  "unpacked_zip_url": "https://github.com/Minhtuan0506/omnivault-extension/releases/download/v3.3.3/OmniVault-GiaiNen-v3.3.3.zip",
+  "crx_sha256": "98d5e5fa204675d41ca106f16bcee9f56cda2b40d2230ae777ddb4bfd1ad7849",
+  "unpacked_zip_url": "https://github.com/Minhtuan0506/omnivault-extension/releases/download/v3.3.4/OmniVault-GiaiNen-v3.3.4.zip",
   "unpacked_latest": "https://minhtuan0506.github.io/omnivault-extension/OmniVault-GiaiNen-latest.zip",
-  "zip_sha256": "95ba5436f861b3db2f351fa19a8a15347afb3b4165a70df771d885fb026f435a",
-  "signature_rsa_b64": "FoNQOZWJUyVoT98BTUULPyD4NUx9Y4Nq/f9OSsrdQv6pqqXzsXZzvE/iynGJ6P4cQD8RwyJWPW/FqSPh4YzrQXd1Mc4HnDCtirbeqMobOPHxScfA/SkY+KPfI5dEXQdrAa4tAJ7jzE1EL7HcylXHwm2O3leduPdGwmhWn/KrImri3/yX2G+iTomP9Lbaued6uHyGmYq93kPCXpVF7rT52oRXmkTAlwXjEGcH21tEnvkMXRiPXQPp2PHpbsRKtemcvjcXv+51nR8716apUaZ3qF0tGH8HgJzPRMdE3iB+TwStsefRKVGcC1i58QRwDgiTXcpew8+3HrMJ6U0fL1cgqg==",
-  "autoupdate_kit_url": "https://github.com/Minhtuan0506/omnivault-extension/releases/download/v3.3.3/OmniVault-TuDongCapNhat-Windows.zip",
-  "release_url": "https://github.com/Minhtuan0506/omnivault-extension/releases/tag/v3.3.3"
+  "zip_sha256": "b3598748caaa060204542c017408dd46d71eaa8387448e5ab20e4ba2b587e883",
+  "signature_rsa_b64": "CXjwCWHx0J22io1NXFaXG5uN7MxG3g5X7U/5Ablw6YHPCU3r74MtQfR14uskdBBCzy+hs23gHC6Yqn1JaBMgbPP4/K5GfutrrplrBoGv4wHYWLEgzqHisxC5PiLJXphC5DgBe7dJ+nXHpPJtGDK25WZrf8B1mX6dMIHruxNneNLArVBZyUBhaEoTwuRJmpaKaj5HeieMsFIX5YGlpkjIX/9vN39aNQyZW2c9wvr30OdDGokyeYKSVCs5FFEf5Qv85h4BnMjYj1ryaP3LhL027JZxN6kWDouQxywYlFjmfjLtYLoscDn2LDfTdhsV0L03fguRy2nGZgS0EyhxChg3AQ==",
+  "autoupdate_kit_url": "https://github.com/Minhtuan0506/omnivault-extension/releases/download/v3.3.4/OmniVault-TuDongCapNhat-Windows.zip",
+  "release_url": "https://github.com/Minhtuan0506/omnivault-extension/releases/tag/v3.3.4"
 }
