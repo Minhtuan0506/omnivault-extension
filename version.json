@@ -1,15 +1,15 @@
 {
-  "version": "3.3.14",
+  "version": "3.3.15",
   "extension_id": "mflfmiibodbccokmmbfbngjbhgmiemco",
-  "published_at": "2026-12-06T01:04:07Z",
-  "changelog": "v3.3.14: Đồng bộ bảo toàn android_packages cho ứng dụng Android (bổ sung cầu nối Agribank com.vnpay.agribank3g), hardening Passkeys WebAuthn L3 & cửa sổ xác nhận độc lập, chống clickjacking Top-Layer/Shadow DOM, chống rollback đồng bộ và tối ưu tự cập nhật 3 tầng.",
-  "crx_url": "https://github.com/Minhtuan0506/omnivault-extension/releases/download/v3.3.14/OmniVault-v3.3.14.crx",
+  "published_at": "2026-12-06T02:42:12Z",
+  "changelog": "v3.3.15: Nâng cấp toàn diện lưu mật khẩu mới (xác minh SPA/OAuth 20s, chặn mật khẩu mặt nạ/OTP/PIN giao dịch, hỗ trợ Shadow DOM & iframe cùng origin), cập nhật mật khẩu an toàn (form đổi mật khẩu thiếu tài khoản, bảo vệ bản ghi Passkey-only, sàn tombstone chống hồi sinh) và đồng bộ 1:1 106 thương hiệu + cô lập subdomain chuẩn xác với Android.",
+  "crx_url": "https://github.com/Minhtuan0506/omnivault-extension/releases/download/v3.3.15/OmniVault-v3.3.15.crx",
   "crx_pages_url": "https://minhtuan0506.github.io/omnivault-extension/OmniVault.crx",
-  "crx_sha256": "a7550f56dbf60272e9fe2ca898d26618d731038b67377244db58285319b58734",
-  "unpacked_zip_url": "https://github.com/Minhtuan0506/omnivault-extension/releases/download/v3.3.14/OmniVault-GiaiNen-v3.3.14.zip",
+  "crx_sha256": "3fe0f9e9c97ec5fe2d93c623a8375976c2ea892bc4c62521283cdd5d2e14f24e",
+  "unpacked_zip_url": "https://github.com/Minhtuan0506/omnivault-extension/releases/download/v3.3.15/OmniVault-GiaiNen-v3.3.15.zip",
   "unpacked_latest": "https://minhtuan0506.github.io/omnivault-extension/OmniVault-GiaiNen-latest.zip",
-  "zip_sha256": "11e43e57d17eb5b0f595f00d38b63378a14408bcb13b0170f30e932f773bf7a5",
-  "signature_rsa_b64": "QNsRo2qE9//CfQyulHfyF5z4of9ZTaYDR5Y56SojcjX8qRnbvaTgt8u1EU9u4Khi9UHhsRAUgsd6s72o1xWv6Eq1jdrqlcxOEFKBBwrNFRG7GM5Zw8XMZG1BWnxZ5zYznjx68D/pwkZkachOLl4J57XFW4AsSJWdkVqEclL5+6uXaPrqKtE+P2dqoUMT4PNfy6RC1qpSVvi3aDPX5XTfaYxTnhfdfOd68+Frkr+uDiBaf0jxwHtWR4vJPApgovzQ1GSeSMZRIHTTWaETCKSLa3/aYigyQZspUUbL8AfBGLvqpXlseZ3kowQOBR9n8oSL6Km6wvXhuikk67lKLjo77w==",
-  "autoupdate_kit_url": "https://github.com/Minhtuan0506/omnivault-extension/releases/download/v3.3.14/OmniVault-TuDongCapNhat-Windows.zip",
-  "release_url": "https://github.com/Minhtuan0506/omnivault-extension/releases/tag/v3.3.14"
+  "zip_sha256": "4451465b08ab70144fd5d6d62d4f1fcd4e28bdfeb1125d50ad447d95af70864a",
+  "signature_rsa_b64": "aOglD3ijXyvbJPdZXuEjD5EJLQg1u0JiM1ePGRFwGEFXvJ/C33VYxEeQIHtDDqMdhBxTXNSELo+iNxyCyvsYQ4NeuMZRd0akU1FL7lJUZiIYA3PUUVE7aPrm2iJ6fCZsJOvLivohPAzan1dkar1jxHPM9QmYdVMrvY9DFedqc07ETVcPyrQQbnUCmihq8hMKIniRiq1sX3ThB5/Qaer/jXWfLocbAHj1Z09JX1tU9BGS9Df18F3ZM0yuIuI+ZV42q0BhpJwLxUrg/KaAwOincklciAD04vSrdokiAL5TSdcOt1R/6Nh6YDSdZfWOaEO7YuQBEBNsculdsAh0/pU+Kg==",
+  "autoupdate_kit_url": "https://github.com/Minhtuan0506/omnivault-extension/releases/download/v3.3.15/OmniVault-TuDongCapNhat-Windows.zip",
+  "release_url": "https://github.com/Minhtuan0506/omnivault-extension/releases/tag/v3.3.15"
 }
