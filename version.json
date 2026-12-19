@@ -1,15 +1,15 @@
 {
-  "version": "3.4.1",
+  "version": "3.4.2",
   "extension_id": "mflfmiibodbccokmmbfbngjbhgmiemco",
-  "published_at": "2026-12-19T01:34:09Z",
-  "changelog": "OmniVault Extension v3.4.1 (Audit Matrix Upgrade): Khoa fail-closed bao ve kho khi IndexedDB loi/bi xoa (khong ghi de kho rong), sua PASSKEY_PROMPT_PREPARE ho tro day du ES256/Ed25519/RS256, khoa chat kiem dinh SPKI P-256/RSA/Ed25519, chuan hoa FIDO CXF 1.0 collections/subCollections/tags va chan object coercion, kiem tra mat khau yeu theo Unicode code point.",
-  "crx_url": "https://github.com/Minhtuan0506/omnivault-extension/releases/download/v3.4.1/OmniVault-v3.4.1.crx",
+  "published_at": "2026-12-19T09:54:10Z",
+  "changelog": "OmniVault Extension v3.4.2 (Zero-Monolith & KEY_MISSING Recovery): Mo-dun hoa toan bo ma nguon (<2000 dong/tep, 32 tep Store / 35 tep GitHub), bo sung luong khoi phuc co xac nhan nguoi dung khi mat khoa thiet bi KEY_MISSING / IDB_UNAVAILABLE / CORRUPT_ENVELOPE, giu nguyen toan ven E2EE & ho tro day du Passkey ES256/Ed25519/RS256 + FIDO CXF 1.0.",
+  "crx_url": "https://github.com/Minhtuan0506/omnivault-extension/releases/download/v3.4.2/OmniVault-v3.4.2.crx",
   "crx_pages_url": "https://minhtuan0506.github.io/omnivault-extension/OmniVault.crx",
-  "crx_sha256": "641b72ab30b75764a4b9137e4cd7ee358bf44f92dd8606f55a02962d47dbda1e",
-  "unpacked_zip_url": "https://github.com/Minhtuan0506/omnivault-extension/releases/download/v3.4.1/OmniVault-GiaiNen-v3.4.1.zip",
+  "crx_sha256": "bbdcb7f89a1b500119d0296a8b4fcfd6a461e2fb347c83a8c16121ac894d86c3",
+  "unpacked_zip_url": "https://github.com/Minhtuan0506/omnivault-extension/releases/download/v3.4.2/OmniVault-GiaiNen-v3.4.2.zip",
   "unpacked_latest": "https://minhtuan0506.github.io/omnivault-extension/OmniVault-GiaiNen-latest.zip",
-  "zip_sha256": "d6a5045425dc0a97381c63c0845a7200c80ed435e0235d9c58d3dba2e9724d05",
-  "signature_rsa_b64": "WURAR2NAoQg2li0S2Z7cBfKYfJGA4h/YJZynfh4D5oE6BQR+49R6hwmYPXkFJpDSWUwtFv7TtJqO4qBBKdTNDJA587/nV9/G0n5weaaG8yt+aScSoLPfj5vOVMUC3Ft4yWaSEh+/0k8HMViWw98CFXN8yi8MyGXpgyjKO4bbDKdU72DeA3LnsAhsEUN4Xc4ePWEYXyhX2ImeMmZfBiCyyNLDdOP4Eep5ISuBqIlRQUfRFxmh+eCGeIMu8lrzn0exto1aPcSgt06U+/WU1NntnJpcKBKUx0EkKsNTnGFhQYSBhjYS1Lk1i6QgC5yvXcO+3D1l6w2AVAJXub7uoHuM/g==",
-  "autoupdate_kit_url": "https://github.com/Minhtuan0506/omnivault-extension/releases/download/v3.4.1/OmniVault-TuDongCapNhat-Windows.zip",
-  "release_url": "https://github.com/Minhtuan0506/omnivault-extension/releases/tag/v3.4.1"
+  "zip_sha256": "ae8724691f725278b434cec2d5ba8a13cc49dabe09c91f3452a3a878a3271145",
+  "signature_rsa_b64": "iKezcJElyRk2mzb9Ft2w6oDL+VieXyQFOUacQopygJHOP+a7I2CPcK87hHFgOk467NKxk6xShHyzq+oc5hoKuBtp8rz6dMI9wc5UCg3KF0B9ucrvt8p+DRrPPAlYoUEXf+xfLWIZJzK5hiemxgCxt5x2rwQzXYiYQ8VtFEyt/MDO+EUw3IZkAAYwVZsrorLpWfmT5zmwQoo7NC1bv1LFfD/4TW/wQdzG8wmlcarh2kU3MO+X8Qh9iN+hfQZVysPgRBwiVLcUC9CGLELA1r7T3//vhC/JZV/eW3zlgjRQb7Ka5Rn5clElQbr5fA2kH7tAfSNC7X+7gQEfafDbu405jg==",
+  "autoupdate_kit_url": "https://github.com/Minhtuan0506/omnivault-extension/releases/download/v3.4.2/OmniVault-TuDongCapNhat-Windows.zip",
+  "release_url": "https://github.com/Minhtuan0506/omnivault-extension/releases/tag/v3.4.2"
 }
